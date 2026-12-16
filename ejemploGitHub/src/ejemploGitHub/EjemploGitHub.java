@@ -6,6 +6,7 @@ public class EjemploGitHub {
 		// TODO Auto-generated method stub
 
 		System.out.println("FRAN");
+		System.out.println("MAX");
 		
 		// Hola 
 	}
